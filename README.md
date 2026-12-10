@@ -1,6 +1,8 @@
 ﻿# Stellar Defender (HTML, CSS, JavaScript)
 
-Stellar Defender is a single-file arcade space shooter built with HTML, CSS, and vanilla JavaScript. Pilot your ship through 20 sectors, collect power-ups, and stop alien formations before they cross the defense line. No frameworks, downloads beyond the game file, or build tools are required.
+Stellar Defender is a single-file arcade space shooter built with HTML, CSS, and vanilla JavaScript. Pilot your ship through 20 sectors, collect power-ups, and stop alien formations before they cross the defense line. No frameworks, installation, or build tools are required.
+
+**🎮 [View online — play Stellar Defender in your browser](https://stellardefender.github.io/)**
 
 ## 👾 Features
 
@@ -36,7 +38,7 @@ No installation or local server is required.
 | Action | Keyboard | Mouse or touch |
 | --- | --- | --- |
 | Move | Arrow keys or WASD | Drag anywhere on the playfield |
-| Fire | Hold Space | Keep the pointer or finger pressed on the playfield |
+| Fire | Hold Space | Press and hold on the playfield |
 | Pause | P or Esc | Select **Pause** |
 | Resume | P or Esc | Select **Resume flight** |
 
@@ -44,7 +46,7 @@ No installation or local server is required.
 
 ## Online Demo
 
-To publish a playable demo, deploy `index.html` to a static host such as GitHub Pages or Netlify. No build command is needed.
+Open the [online demo](https://stellardefender.github.io/) and select **New mission** to start playing. To host your own copy, deploy `index.html` to a static host such as GitHub Pages or Netlify. No build command is needed.
 
 ## 📁 Project Structure
 
@@ -62,7 +64,7 @@ README.md     # Setup instructions, controls, and gameplay overview
 
 ## 📄 License
 
-Released under the MIT License. Copyright © 2025 Valentyn Kolesnikov.
+Released under the MIT License.
 
 ## 🙏 Acknowledgments
 
